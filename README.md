@@ -1,10 +1,22 @@
+[![KWIP · KWIP Skills · Workflows for coding agents](https://kwip.info/cards/kwip-skills.png?v=e5feb4f31159)](https://kwip.info/work/kwip-skills/)
+
 # KWIP Skills
 
-Reusable agent workflows for building software deliberately: clear workspace ownership,
-design review, meaningful TDD, replaceable components and verification that respects scope.
+**A test suite finishes twice as fast. Did the code get faster, or did some tests stop running?**
 
-These are instructions, not an execution engine or a claim of achieved test timings.
-Adapt them to a repository's actual contracts, tools, budget and user authorization.
+KWIP Skills gives coding agents five reusable workflows for questions like this. Each is a plain-text instruction set you can inspect, adapt and use independently.
+
+[Project notes on kwip.info](https://kwip.info/work/kwip-skills/) · [Trevor Ewert on LinkedIn](https://www.linkedin.com/in/trevor-ewert/) · [MIT license](LICENSE)
+
+## Try one workflow
+
+Open [verification strategy](skills/verification-strategy/SKILL.md) and use this fictional example with an agent that has access to the skill.
+
+> The original suite ran 120 cases in 90 seconds. A candidate runs 100 in 45 seconds and excludes setup time. Compare the evidence, list what is missing and propose a fair rerun. Keep the current release checks in place.
+
+A useful answer accounts for the missing 20 cases, compares the same timing boundaries and separates quicker feedback from evidence needed for release. No agent installation or access to a real project is needed to inspect the example.
+
+## Choose a skill
 
 | Skill | Use it for |
 |---|---|
