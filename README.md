@@ -6,7 +6,7 @@
 
 KWIP Skills gives coding agents five reusable workflows for questions like this. Each is a plain-text instruction set you can inspect, adapt and use independently.
 
-[Project notes on kwip.info](https://kwip.info/work/kwip-skills/) · [Trevor Ewert on LinkedIn](https://www.linkedin.com/in/trevor-ewert/) · [MIT license](LICENSE)
+[Five workflows for AI coding agents](https://kwip.info/work/kwip-skills/) · [Trevor Ewert on LinkedIn](https://www.linkedin.com/in/trevor-ewert/) · [MIT license](LICENSE)
 
 ## Try one workflow
 
